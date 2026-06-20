@@ -1,0 +1,291 @@
+cluster,violations,lat,lon,peak_hour,peak_day,share_pct,priority,location,junction,police_station,center_code
+0,928,12.924025996873498,77.61967855517874,19.0,Monday,0.31586650555659557,High,"Domlur Inner Ring Road, Block 2, Koramangala, Bengaluru, Karnataka. Pin-560068 (India)",BTP137 - Madiwala Traffic PS Junction,Madiwala,9
+1,547,12.957366371062411,77.51870710710142,6.0,Thursday,0.18618424411579504,High,"Gnana Bharathi Road, Manasa Layout, Nagarbhavi, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Byatarayanapura,26
+2,133017,12.980820083224758,77.56903894748135,5.0,Sunday,45.2754471655406,Critical,"5th Main Road, Kempe Gowda Circle, Gandhi Nagar, Bengaluru, Karnataka. Pin-560009 (India)",No Junction,Upparpet,3
+3,33982,12.983737561857195,77.60690253469338,5.0,Sunday,11.566568525672663,Critical,"Kamaraj Road, Sri Nagamma Devi Circle, Sivanchetti Gardens, Bengaluru, Karnataka. Pin-560042 (India)",BTP051 - Safina Plaza Junction,Shivajinagar,16
+4,5585,13.007847852493502,77.69311526142238,19.0,Sunday,1.9009853809629162,Critical,"MBT Road, Devasandra Junction, KR Puram, Bengaluru, Karnataka. Pin-560036 (India)",No Junction,K.R. Pura,15
+5,2139,12.91250759231969,77.63610850024556,8.0,Sunday,0.7280586803723685,High,"17th Cross Road, Sector 7, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,HSR Layout,45
+6,299,12.87437770993498,77.54148177739411,5.0,Sunday,0.1017716434929117,Low,"Konanakunte Main Road, Paramount Gardens, Jyotipuram, Thalaghattapura, Bengaluru, Karnataka. Pin-560109 (India)",No Junction,Thalagattapura,83
+7,771,12.899980105279036,77.67555944188965,5.0,Sunday,0.2624278833880767,High,"Amrutha College Road, Azalea, Owners Court Layout, Kasavanahalli, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Bellandur,82
+8,19649,12.936795012451809,77.69127588355019,22.0,Wednesday,6.687996732415461,Critical,"New Horizon College Road, New Horizon College of Engineering, Kadubisanahalli, Bengaluru, Karnataka. Pin-560103 (India)",No Junction,HAL Old Airport,13
+9,258,12.915635414341086,77.65169095426356,5.0,Tuesday,0.08781633451896731,Low,"27th Main Road, Sector 1, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,HSR Layout,45
+10,266,13.04543737443609,77.50700083496241,0.0,Tuesday,0.0905393216358345,Low,"Mumbai Bengaluru Highway, Hesaragatta Cross Junction, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",No Junction,Peenya,20
+11,4464,12.965376038636986,77.64424704815058,2.0,Sunday,1.5194268112118996,Critical,"Domlur Inner Ring Road, HAL Stage 2, Indiranagar, Bengaluru, Karnataka. Pin-560008 (India)",No Junction,Jeevanbheemanagar,4
+12,2127,12.84183117957913,77.6460766927642,7.0,Sunday,0.7239741996970677,High,"Neeladri Road, Ajmera Annex, Karuna Nagar, Doddathogur, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+13,3027,12.992608665659205,77.58896209603601,22.0,Tuesday,1.0303102503446282,High,"Palace Road, Kalpana Circle, Vasant Nagar, Bengaluru, Karnataka. Pin-560001 (India)",BTP032 - Windsor Circle,High ground,11
+14,244,12.934975759016393,77.53651790614755,21.0,Wednesday,0.0830511070644497,Low,"8th Main Road, Veerannana Guda, Veerabhadra Nagar, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",No Junction,Banashankari,23
+15,1712,12.995885591357865,77.6951923254937,5.0,Sunday,0.5827192430095816,High,"Whitefield Road, Phoenix Marketcity, Dyavasandra Industrial Estate Phase 2, Mahadevapura, Bengaluru, Karnataka. Pin-560048 (India)",No Junction,Mahadevapura,84
+16,4103,12.896535580191513,77.6356916056563,21.0,Tuesday,1.3965520175632669,Critical,"Hosapalya Main Road, BKL Colony, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,HSR Layout,45
+17,4134,12.998359723821098,77.67284265711832,19.0,Thursday,1.4071035926411273,Critical,"Outer Ring Road, Venkatappa Colony, Mahadevapura, Bengaluru, Karnataka. Pin-560016 (India)",No Junction,Mahadevapura,84
+18,5072,13.185395576930205,77.68049667064867,23.0,Wednesday,1.726373832093807,Critical,"Unnamed Road, Begur Chikkanahalli, Bengaluru, Karnataka. Pin-562149 (India)",No Junction,Chikkajala,40
+19,480,12.989557302862103,77.50317819739534,5.0,Monday,0.1633792270120322,High,"Magadi Main Road, Hanumantharayan Palya, Sunkadakatte, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+20,71,12.875619752112675,77.67084454788731,6.0,Tuesday,0.024166510662196432,Low,"Amrutha College Road, Rayasandra Circle, Rayasandra, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+21,72,13.010795259722222,77.50633090972222,3.0,Tuesday,0.02450688405180483,Low,"Rajgopal Nagar Main Road, M Ramaiah Layout, Stage 2, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Peenya,20
+22,21,12.985806198071932,77.64506155143465,21.0,Wednesday,0.007147841181776409,Low,"Old Madras Road, Aveda Meta, Binnamangala, Indiranagar, Bengaluru, Karnataka. Pin-560038 (India)",No Junction,Banaswadi,34
+23,100,12.920146411000001,77.645033209,23.0,Friday,0.03403733896084005,Low,"19th Main Road, Park Square Apartment, Sector 4, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,HSR Layout,45
+24,79,12.95433261772152,77.64089440886076,2.0,Wednesday,0.02688949777906363,Low,"Domlur Inner Ring Road, West Wing, Amar Jyothi Layout, Domlur, Bengaluru, Karnataka. Pin-560071 (India)",No Junction,Jeevanbheemanagar,4
+25,42,13.009083047619047,77.75887668809524,0.0,Wednesday,0.014295682363552819,Low,"Whitefield Main Road, Pioneer Moonstone, Seegehalli, Bengaluru, Karnataka. Pin-560067 (India)",No Junction,Mahadevapura,84
+26,636,12.913772039779875,77.60666553883648,6.0,Saturday,0.21647747579094265,High,"7th Cross Road, MICO Layout, BTM Layout Stage 2, Bengaluru, Karnataka. Pin-560076 (India)",No Junction,Mico Layout,31
+27,4468,12.922757224748509,77.58111726286901,3.0,Saturday,1.520788304770333,Critical,"5th Main Road, Shri Vinayaka Circle, Jayanagar, Bengaluru, Karnataka. Pin-560011 (India)","BTP189 - New Diagonal Road, Jayanagar",Jayanagara,25
+28,63,12.903203322222222,77.62609602698411,5.0,Saturday,0.021443523545329225,Low,"Kodichikkanahalli Main Road, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,Madiwala,9
+29,739,12.979134017929727,77.64034929755584,4.0,Friday,0.2515359349206079,High,"Chinmaya Mission Hospital Road, KFC Circle, Indiranagar, Bengaluru, Karnataka. Pin-560038 (India)",No Junction,Jeevanbheemanagar,4
+30,215,12.906818271709689,77.69664554425349,2.0,Wednesday,0.07318027876580609,Low,"Sarjapura Main Road, Doddakannelli Circle, Doddakannelli, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Bellandur,82
+31,549,13.056699274809763,77.59255801787563,5.0,Saturday,0.18686499089501182,High,"Bellary Road, Godrej Platinum, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",No Junction,Kodigehalli,18
+32,1612,12.94142645446344,77.58791022664555,21.0,Sunday,0.5486819040487415,High,"9th Main Road, Block 2, Jayanagar East, Bengaluru, Karnataka. Pin-560011 (India)",No Junction,Wilson Garden,32
+33,339,12.9266994100295,77.55074285663717,4.0,Wednesday,0.11538657907724775,Low,"Dr Vishwesha Teertha Swamy Gala Road, Kathriguppe Circle, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",BTP155 - Katriguppe Junction,Banashankari,23
+34,3549,13.035714041560025,77.58909340663583,23.0,Wednesday,1.2079851597202131,Critical,"Bellary Road, Vinayaka Nagar, Hebbal, Bengaluru, Karnataka. Pin-560024 (India)",No Junction,Hebbala,18
+35,1496,13.013156656684492,77.5294889889706,5.0,Wednesday,0.509198590854167,High,"Dr Rajkumar Puniya Bhoomi Road, Block 2, Nandini Layout, Bengaluru, Karnataka. Pin-560096 (India)",No Junction,Rajajinagar,6
+36,688,13.022014316133722,77.59230801438953,23.0,Tuesday,0.2341768920505795,High,"RT Nagar Main Road, Judicial Officers HBCS, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",No Junction,R.T. Nagar,21
+37,1425,12.93150796477193,77.60703496856141,21.0,Tuesday,0.4850320801919706,High,"Sadduguntepalya Road, Bharthi Layout, Sadduguntepalya, Bengaluru, Karnataka. Pin-560029 (India)",No Junction,Mico Layout,31
+38,102,13.047860276470587,77.54282144901961,21.0,Friday,0.03471808574005684,Low,"HMT Main Road, HMT Circle, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",No Junction,Jalahalli,43
+39,163,12.903780292650849,77.70392162679535,6.0,Sunday,0.055480862506169265,Low,"Chikkabellanduru Road, Ram Circle, Hadosiddapura, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Bellandur,82
+40,587,12.9972252220214,77.5833296394016,4.0,Saturday,0.19979917970013106,High,"Anna Basavanna Road, RV Layout, Seshadripuram, Bengaluru, Karnataka. Pin-560020 (India)",BTP032 - Windsor Circle,Sheshadripuram,87
+41,930,12.993497432883979,77.66237166206525,9.0,Monday,0.3165472523358124,High,"Old Madras Road, Gopalan Signature Mall, Nagavara Palya, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",No Junction,Banaswadi,34
+42,374,12.888499698926912,77.56267182387805,5.0,Monday,0.12729964771354174,Low,"Konanakunte Main Road, Gopalan Jewels, Siddanna Layout, Bikaspura, Bengaluru, Karnataka. Pin-560062 (India)",No Junction,Thalagattapura,83
+43,1146,13.047706961692844,77.57562131230367,21.0,Wednesday,0.39006790449122686,High,"Bhadrappa Flyover, Nagashetty Halli, RMV Stage 2, Bengaluru, Karnataka. Pin-560094 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+44,6219,13.070993605698346,77.58844404747549,6.0,Monday,2.1167821099746424,Critical,"Sahakar Nagar Road, Fortuna Acacia, Byatarayanapura, Bengaluru, Karnataka. Pin-560092 (India)",No Junction,Kodigehalli,18
+45,723,13.024696408585749,77.58526681877348,5.0,Tuesday,0.2460899606868735,High,"Bellary Road, HGH Layout, Ganga Nagar, Bengaluru, Karnataka. Pin-560032 (India)",No Junction,R.T. Nagar,21
+46,51,12.917050117647058,77.50018557647059,5.0,Thursday,0.01735904287002842,Low,"Global City Tech Park Road, Mylasandra Village, Mylasandara, Bengaluru, Karnataka. Pin-560059 (India)",No Junction,Kengeri,42
+47,3507,12.944246169864282,77.5715309384044,5.0,Sunday,1.1936894773566604,Critical,"Sri DV Gundappa Road, Shopper Junction, Basavanagudi, Bengaluru, Karnataka. Pin-560004 (India)",BTP108 - Tagore Park Junction,Basavanagudi,7
+48,684,12.987433635233918,77.73454493289474,6.0,Thursday,0.2328153984921459,High,"Whitefield Road, Sadaramangala Industrial Area, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+49,190,12.972553573157896,77.50816716684211,2.0,Friday,0.06467094402559607,Low,"Kengeri Main Road, Papareddypalya Circle, Nagarbhavi Stage 2, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Jnanabharathi,85
+50,957,13.062701759038662,77.58900874660397,7.0,Friday,0.3257373338552392,High,"20th Main Road, Block G, Sahakara Nagar, Bengaluru, Karnataka. Pin-560092 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+51,36,12.944704058333334,77.60274100833334,1.0,Tuesday,0.012253442025902415,Low,"Bannerghatta Main Road, Mythreyi Naimisha, Adugodi, Bengaluru, Karnataka. Pin-560030 (India)",BTP134 - Mico Bande,Adugodi,5
+52,4201,12.966049237665123,77.715403116213,23.0,Tuesday,1.4299086097448903,Critical,"ITPL Main Road, Brigade Tech Gardens, Brookefield, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,HAL Old Airport,13
+53,108,12.912877417033686,77.48094441589475,0.0,Wednesday,0.036760326077707246,Low,"Kengeri Magadi Road, Police Quarters, Stage 1, Kengeri Satellite Town, Bengaluru, Karnataka. Pin-560060 (India)",No Junction,Kengeri,42
+54,206,12.906566735369342,77.54471301300998,7.0,Thursday,0.07011691825933047,Low,"Subramanyapura Main Road, Vallabha Nagar, Uttarahalli, Bengaluru, Karnataka. Pin-560061 (India)",No Junction,K.S. Layout,35
+55,61,13.04591340011788,77.52234457733293,18.0,Friday,0.020762776766112424,Low,"SM Road, Sri Ayyappa Nagar, Jalahalli West, Bengaluru, Karnataka. Pin-560015 (India)",No Junction,Jalahalli,43
+56,2873,12.948374406589403,77.53545452570827,5.0,Saturday,0.9778927483449344,High,"Mysore Road, Satellite Bus Stand Junction, New Timber Yard Layout, Bengaluru, Karnataka. Pin-560026 (India)",BTP096 - Gali Anjaneya Temple,Byatarayanapura,26
+57,951,13.191236302187171,77.64621581004205,20.0,Sunday,0.3236950935175888,High,"Bengaluru Bellary Road, Sadahalli Gate Junction, Navarathna Agrahara, Bengaluru, Karnataka. Pin-562157 (India)",No Junction,Chikkajala,40
+58,125,12.983769514730753,77.52926554202656,23.0,Thursday,0.04254667370105005,Low,"G Narayana Kumar Road, Soundarya Kamakshi, Karekallu, Kamakshipalya, Bengaluru, Karnataka. Pin-560079 (India)",No Junction,Kamakshipalya,33
+59,300,12.917395986551805,77.67225939949999,5.0,Wednesday,0.10211201688252011,Low,"Sarjapura Main Road, Divyasree Elan Homes, Bellandur, Bengaluru, Karnataka. Pin-560103 (India)",No Junction,Bellandur,82
+60,1255,13.027832779467396,77.57480464281113,5.0,Tuesday,0.42716860395854256,High,"80 Feet Road, Block 2, Armane Nagar, Bengaluru, Karnataka. Pin-560094 (India)",No Junction,Sadashivanagar,10
+61,228,13.04583421885965,77.75027977368421,6.0,Tuesday,0.0776051328307153,Low,"1st Cross Road, Subhams Antique City, Konadasapura, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+62,57,12.893978817543859,77.56801729298245,6.0,Friday,0.019401283207678824,Low,"Bikasipura Main Road, LMC Industrial Layout, Konanakunte, Bengaluru, Karnataka. Pin-560062 (India)",No Junction,K.S. Layout,35
+63,265,12.819330239245284,77.68847547132076,20.0,Friday,0.09019894824622611,Low,"Hosur Road, Janatha Colony, Bommasandra, Bengaluru, Karnataka. Pin-560099 (India)",No Junction,Electronic City,38
+64,105,13.035413651428572,77.73533678190476,21.0,Sunday,0.03573920590888204,Low,"MBT Road, Avalahalli South Taluka, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+65,3110,12.934698553545601,77.62162782863189,6.0,Sunday,1.0585612416821253,Critical,"20th Main Road, Block 7, Koramangala, Bengaluru, Karnataka. Pin-560095 (India)",No Junction,Adugodi,5
+66,53,13.004443105660377,77.71090430377359,0.0,Sunday,0.01803978964924522,Low,"Basavanapura Road, KR Puram, Bengaluru, Karnataka. Pin-560036 (India)",No Junction,K.R. Pura,15
+67,569,12.978932398361906,77.69530163684362,22.0,Thursday,0.19367245868717986,High,"Outer Ring Road, Doddanekundi, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,Mahadevapura,84
+68,630,13.034887929284473,77.62449657204762,21.0,Saturday,0.21443523545329224,High,"5th Cross Road, Rajath Greens, Block 5 Stage 1, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,K.G. Halli,46
+69,74,13.083563110810811,77.63752727297297,8.0,Sunday,0.025187630831021632,Low,"Munninarasimha Road, Prisha Orchids, Chokkanahalli, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Hennuru,81
+70,269,13.022330672360267,77.63867302022415,7.0,Monday,0.0915604418046597,Low,"CMR Road, Jahnavi Layout, Kalyan Nagar, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,Banaswadi,34
+71,844,13.097250795888531,77.59933336648871,20.0,Tuesday,0.28727514082948996,High,"Jakkur Main Road, Raitarasanthe, Nehru Nagar, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+72,394,13.04845601606599,77.49820598353638,20.0,Wednesday,0.13410711550570978,High,"Mumbai Bengaluru Highway, Nagasandra, Bengaluru, Karnataka. Pin-560073 (India)",No Junction,Chikkabanavara,86
+73,618,12.90801301197411,77.60082311488674,0.0,Saturday,0.21035075477799145,High,"1st Cross Road, Sarakki Industrial Layout, JP Nagar Phase 3, Bengaluru, Karnataka. Pin-560078 (India)",BTP130 - GD Mara Junction,Mico Layout,31
+74,252,13.006947482142857,77.57961109047618,6.0,Friday,0.0857740941813169,Low,"3rd Main Road, Bashyam Circle, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",No Junction,Sadashivanagar,10
+75,80,12.856584324054419,77.58891216131305,4.0,Friday,0.027229871168672034,Low,"Bannerghatta Main Road, Anjanapura Upavalaya, Gottigere, Bengaluru, Karnataka. Pin-560083 (India)",No Junction,Hulimavu,44
+76,124,13.05504659435484,77.50757580887097,5.0,Sunday,0.04220630031144165,Low,"Hesaraghatta Main Road, Defence Colony, Bagalagunte, Bengaluru, Karnataka. Pin-560073 (India)",No Junction,Chikkabanavara,86
+77,489,12.96098565807771,77.51158995132924,6.0,Sunday,0.1664425875185078,High,"Mallathahalli Road, Sri Gurukrupa Layout, Nagarbhavi Stage 2, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Jnanabharathi,85
+78,52,13.011986961538462,77.53525436538462,5.0,Saturday,0.01769941625963682,Low,"Nandini Layout Club Road, APMC Government Quarters, Nandini Layout, Bengaluru, Karnataka. Pin-560096 (India)",No Junction,Rajajinagar,6
+79,428,13.032785182655713,77.55897003042527,23.0,Tuesday,0.1456798107523954,High,"MS Ramaiah Road, Mattikere Layout, Mathikere Extension, Bengaluru, Karnataka. Pin-560054 (India)",No Junction,Yeshwanthpura,22
+80,174,12.896648908045975,77.72005069310345,5.0,Friday,0.059224969791861676,Low,"Sarjapura Main Road, Kodathi Gate, Kodathi, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Whitefield,39
+81,50,13.05868892,77.46640604999999,21.0,Thursday,0.017018669480420023,Low,"Mumbai Bengaluru Highway, Bynapalya, Madanaiyakanahalli, Bengaluru, Karnataka. Pin-562162 (India)",No Junction,No Police Station,86
+82,54,12.999466585185186,77.48873818333333,6.0,Friday,0.018380163038853623,Low,"Andhrahalli Main Road, Soundarya Layout, Andhrahalli, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+83,257,12.949859695719844,77.59732241828793,5.0,Monday,0.08747596112935892,Low,"H Siddiah Road, Narayanpura, Wilson Garden, Bengaluru, Karnataka. Pin-560030 (India)","BTP123 - 10th Cross, Wilson Garden",Wilson Garden,32
+84,217,13.057287523502303,77.5469449046083,6.0,Sunday,0.07386102554502288,Low,"Soniya Gandhi Road, Gangamma Circle, Ramchandrapura, Bengaluru, Karnataka. Pin-560013 (India)",No Junction,Jalahalli,43
+85,575,12.870561056919565,77.65487131049994,7.0,Friday,0.19571469902483024,High,"Hosa Road, Channakeshava Nagar, Singasandra, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+86,480,12.912427909917957,77.68093200857514,4.0,Sunday,0.1633792270120322,High,"Sarjapura Main Road, Kaikondrahalli, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Bellandur,82
+87,42,13.02279510952381,77.56294369523809,0.0,Sunday,0.014295682363552819,Low,"HMT Main Road, Devanarapalya, Yeshwanthpur, Bengaluru, Karnataka. Pin-560054 (India)",No Junction,Yeshwanthpura,22
+88,329,13.009901905471125,77.54335037112462,22.0,Friday,0.11198284518116373,Low,"8th Main Road, Sri Vasavi Garden, Mahalakshmi Layout, Bengaluru, Karnataka. Pin-560086 (India)",No Junction,Rajajinagar,6
+89,579,12.875989753117796,77.59582866390355,0.0,Wednesday,0.19707619258326387,High,"Shri Ramalingeshwara Cave Temple Road, Royal Meenakshi Mall, Hulimavu, Bengaluru, Karnataka. Pin-560076 (India)",No Junction,Hulimavu,44
+90,89,12.906308450561797,77.59144670674158,21.0,Tuesday,0.030293231675147636,Low,"Dr Rajkumar Puniya Bhoomi Road, Narasimhaiah Garden, JP Nagar Phase 5, Bengaluru, Karnataka. Pin-560078 (India)",BTP222 - Delmia Circle,J.P. Nagar,88
+91,56,12.938113279967343,77.55620864876023,5.0,Friday,0.019060909818070425,Low,"80 Feet Main Road, Sri Srinivasa Nagar Circle, Banashankari Stage 1, Bengaluru, Karnataka. Pin-560050 (India)",No Junction,Basavanagudi,7
+92,174,13.004555005577945,77.75711041419368,2.0,Sunday,0.059224969791861676,Low,"Whitefield Main Road, Sri Sathya Sai Gokulam, Sai Colony, Kadugodi, Bengaluru, Karnataka. Pin-560067 (India)",No Junction,Mahadevapura,84
+93,1029,12.960821141439084,77.5284678631086,6.0,Wednesday,0.3502442179070441,High,"4th Main Road, Sri Basaveshwara HBCS, Phase 1, Chandra Layout Stage 2, Bengaluru, Karnataka. Pin-560040 (India)",No Junction,Byatarayanapura,26
+94,227,12.910825616740087,77.64458884229076,4.0,Sunday,0.0772647594411069,Low,"19th Main Road, Sector 2, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,HSR Layout,45
+95,52,13.026376003846154,77.72058755961538,5.0,Tuesday,0.01769941625963682,Low,"MBT Road, Kodandaram, Medahalli, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+96,62,13.010787058064516,77.58359463064517,6.0,Sunday,0.021103150155720826,Low,"10th Main Road, Achaiah Chetty Layout, RMV Extension, Sadashiva Nagar, Bengaluru, Karnataka. Pin-560080 (India)",BTP030 - Mekhri Circle,Sadashivanagar,10
+97,405,13.093635515308641,77.59422695061728,0.0,Sunday,0.1378512227914022,High,"Allalasandra Main Road, Taralabalu Enclave, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+98,488,13.049988242213116,77.59311201967213,21.0,Tuesday,0.1661022141288994,High,"Bellary Road, Esteem Mall, Hebbal Kempapura, Bengaluru, Karnataka. Pin-560024 (India)",No Junction,Kodigehalli,18
+99,46,12.931521104347826,77.59255009565217,7.0,Wednesday,0.01565717592198642,Low,"10th Cross Road, LIC Colony Junction, Jayanagar East, Bengaluru, Karnataka. Pin-560011 (India)",No Junction,Jayanagara,25
+100,183,12.94100406612022,77.74736585737705,6.0,Tuesday,0.062288330298337274,Low,"Muthsandra Main Road, KSRTC Travel House Junction, Varthur Marattahalli, Bengaluru, Karnataka. Pin-560087 (India)",No Junction,Whitefield,39
+101,1237,12.971760568690783,77.65808524076803,1.0,Thursday,0.4210418829455913,High,"Pusa Thippasandra Main Road, Nada Prabhu Kempegowda Circle, New Thippasandra, Bengaluru, Karnataka. Pin-560075 (India)",No Junction,Jeevanbheemanagar,4
+102,111,13.071952485585586,77.63372531531532,2.0,Tuesday,0.037781446246532444,Low,"Thanisandra Main Road, Ex Serviceman Layout, Hegde Nagar, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+103,221,12.987440693583867,77.61868147422568,4.0,Thursday,0.0752225191034565,Low,"Professor K Venkatachalam Circle, Venkatachalam Circle, Sivanchetti Gardens, Bengaluru, Karnataka. Pin-560042 (India)",No Junction,Pulikeshinagar(F.Town),14
+104,36,12.91540688611111,77.61574693611111,22.0,Tuesday,0.012253442025902415,Low,"31st Main Road, Someshwara Colony, BTM Layout Stage 2, Bengaluru, Karnataka. Pin-560076 (India)","BTP164 - 29th Main Road, BTM Layout",Mico Layout,31
+105,57,12.985471208264963,77.47977978192984,6.0,Friday,0.019401283207678824,Low,"Magadi Main Road, Byadrahalli, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+106,198,12.958858078682368,77.65640525149249,1.0,Monday,0.06739393114246328,Low,"Old Airport Road, Thimma Reddy Layout, Murugeshpalya, Bengaluru, Karnataka. Pin-560017 (India)",No Junction,Jeevanbheemanagar,4
+107,140,13.098973160714285,77.57657996928572,22.0,Monday,0.04765227454517606,Low,"Yelahanka New Town Main Road, 1st Stage, Yelahanka New Town, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+108,50,13.019342605136515,77.70868623212972,6.0,Saturday,0.017018669480420023,Low,"MBT Road, Zero Tolerance Junction, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+109,310,13.121580653064516,77.63115128370968,19.0,Saturday,0.10551575077860412,Low,"Bellahali Main Road, Niranthara Layout, Dwarka Nagar, Kattigenahalli, Bengaluru, Karnataka. Pin-560063 (India)",No Junction,Chikkajala,40
+110,170,12.882907712751898,77.59660637107817,6.0,Saturday,0.05786347623342807,Low,"Bannerghatta Main Road, Vijay Shree Layout, Hulimavu, Bengaluru, Karnataka. Pin-560076 (India)",No Junction,J.P. Nagar,88
+111,27,12.938160625925926,77.59858046296296,4.0,Tuesday,0.009190081519426812,Low,"Hosur Road, Hombegowda Nagar, Bengaluru, Karnataka. Pin-560029 (India)",BTP126 - Dairy Circle,Wilson Garden,32
+112,21,12.986590257070453,77.64806567218797,8.0,Wednesday,0.007147841181776409,Low,"Suranjan Das Road, Byappanahalli Junction, Baiyappanahalli, Bengaluru, Karnataka. Pin-560038 (India)",No Junction,Jeevanbheemanagar,4
+113,148,13.003463336486487,77.72349642094595,22.0,Tuesday,0.050375261662043265,Low,"Kodigehalli Main Road, Aryav Greenfields, Kadugodi, KR Puram, Bengaluru, Karnataka. Pin-560067 (India)",No Junction,K.R. Pura,15
+114,112,13.06025901564737,77.57652028932723,4.0,Thursday,0.03812181963614085,Low,"Kodigehalli Main Road, Kodigehalli Circle, Sahakara Nagar, Bengaluru, Karnataka. Pin-560092 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+115,242,12.917177802479339,77.59607140371901,21.0,Saturday,0.0823703602852329,Low,"East End A Main Road, Dr BR Ambedkar Circle, Jayanagar, Bengaluru, Karnataka. Pin-560069 (India)","BTP202 - East End Main Road, Jayanagar",Jayanagara,25
+116,399,12.951439568419085,77.71746167328988,3.0,Thursday,0.13580898245375178,High,"Vibgyor High School Road, Samhita Rainbow MTB Apartment, Green Garden Layout, Munnekolala, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,Whitefield,39
+117,241,12.987122598519731,77.5195472514099,4.0,Saturday,0.0820299868956245,Low,"Dr Rajkumar Puniya Bhoomi Road, Sumnahalli Junction, Kamakshipalya, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+118,29,13.037399520689656,77.5353894862069,3.0,Wednesday,0.009870828298643611,Low,"Watch Factory Road, Brigade Rubix, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Jalahalli,43
+119,29,12.914030731034483,77.66667892413793,2.0,Friday,0.009870828298643611,Low,"Haralur Road, Alaya Villament, Ambalipura, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,Bellandur,82
+120,95,13.036080080000001,77.5672263663158,5.0,Thursday,0.03233547201279804,Low,"Padmasri CK Venkata Ramaiah Road, Block 3, RMV Stage 2, Bengaluru, Karnataka. Pin-560094 (India)",No Junction,Sadashivanagar,10
+121,192,12.894805655729167,77.59912359895833,1.0,Thursday,0.06535169080481289,Low,"Bannerghatta Main Road, Indian Institute of Management, Bengaluru, Karnataka. Pin-560076 (India)",No Junction,J.P. Nagar,88
+122,229,13.09934513886463,77.58779029475983,6.0,Sunday,0.0779455062203237,Low,"3rd A Cross Road, East Colony, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+123,113,12.979784115044248,77.65257714778761,1.0,Wednesday,0.03846219302574925,Low,"Dr APJ Abdul Kalam Marg, Sir CV Raman Circle, CV Raman Nagar, Bengaluru, Karnataka. Pin-560093 (India)",No Junction,Banaswadi,34
+124,323,12.93831176947125,77.57800156451847,0.0,Monday,0.10994060484351334,Low,"Old Kanakapura Road, Krest Park Apartment, Basavanagudi, Bengaluru, Karnataka. Pin-560004 (India)",BTP216 - Yediyur Junction,Basavanagudi,7
+125,124,13.019707624463727,77.53835777841338,23.0,Saturday,0.04220630031144165,Low,"Kanteerava Studio Road, Parimala Nagar, Nandini Layout, Bengaluru, Karnataka. Pin-560096 (India)",No Junction,Rajajinagar,6
+126,36,12.901309119444443,77.70900777222222,1.0,Thursday,0.012253442025902415,Low,"Sarjapura Main Road, East Park Residences, Hadosiddapura, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Whitefield,39
+127,250,13.050494744400002,77.52553118239999,5.0,Tuesday,0.0850933474021001,Low,"Chikka Banavara RS Road, Prasad Enclave, Jalahalli, Bengaluru, Karnataka. Pin-560015 (India)",No Junction,Jalahalli,43
+128,196,13.05095445,77.5526802505102,22.0,Tuesday,0.06671318436324648,Low,"Rajatha Bhavana Road, Dr K Shivaramakarantha Circle, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",No Junction,Jalahalli,43
+129,72,12.938415265277778,77.49284734722222,6.0,Tuesday,0.02450688405180483,Low,"Kengeri Main Road, Rajarajeshwari Layout, Nagadevanahalli, Bengaluru, Karnataka. Pin-560056 (India)",No Junction,Jnanabharathi,85
+130,374,13.0035081342246,77.59467444224599,22.0,Wednesday,0.12729964771354174,Low,"Jayamahal Main Road, Munireddypalya, JC Nagar, Bengaluru, Karnataka. Pin-560006 (India)",No Junction,R.T. Nagar,21
+131,158,12.951260789240507,77.60706406455697,22.0,Tuesday,0.05377899555812726,Low,"Anepalya Main Road, Muthanna Garden, Nilsandra, Bengaluru, Karnataka. Pin-560030 (India)",BTP132 - Anepalya Junction,Ashok Nagar,8
+132,43,13.007714037209302,77.61286578372092,3.0,Friday,0.01463605575316122,Low,"Tannery Road, AK Colony, Devarajeevana Halli, Bengaluru, Karnataka. Pin-560045 (India)",No Junction,K.G. Halli,46
+133,30,13.025680653333334,77.62804319666667,22.0,Tuesday,0.010211201688252012,Low,"80 Feet Road, Brindavan Nagar, HBR Layout, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,K.G. Halli,46
+134,156,12.910333316487511,77.5508473616632,6.0,Friday,0.053098248778910465,Low,"Subramanyapura Main Road, VVR Supreme Residency, Chikkalsandra, Bengaluru, Karnataka. Pin-560061 (India)",No Junction,K.S. Layout,35
+135,89,13.006517407865168,77.56377503820224,1.0,Friday,0.030293231675147636,Low,"Canara Union Road, Chitrapur Circle, Malleshwaram, Bengaluru, Karnataka. Pin-560003 (India)",No Junction,Malleshwaram,19
+136,97,13.045509112371136,77.62711825670104,8.0,Thursday,0.03301621879201484,Low,"Thanisandra Main Road, Tuba Layout, Thanisandra, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+137,477,13.04034222264151,77.51768050901468,6.0,Sunday,0.162358106843207,High,"Jalahalli Cross Road, Jalahalli Cross Junction, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Peenya,20
+138,88,12.966820373863635,77.65828947727273,2.0,Tuesday,0.02995285828553924,Low,"1st Cross Road, Jeevan Bima Nagar, Bengaluru, Karnataka. Pin-560075 (India)",No Junction,Jeevanbheemanagar,4
+139,38,13.048945555263158,77.54781952894736,5.0,Monday,0.012934188805119215,Low,"HMT Main Road, Muni Venkatappa Block, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",No Junction,Jalahalli,43
+140,100,12.975870216999999,77.531474673,7.0,Wednesday,0.03403733896084005,Low,"60 Feet Road, Prasanthnagar Circle, Vijaya Nagar North, Bengaluru, Karnataka. Pin-560079 (India)",BTP214 - 5th Main Chamrajpet  Junction,Vijayanagara,30
+141,64,12.907692703944067,77.53291326679918,0.0,Wednesday,0.021783896934937628,Low,"4th Main Road, Subramanyapura, Bengaluru South City Corporation, Bengaluru, Bangalore South, Bengaluru Urban, Karnataka, 560061, India",No Junction,K.S. Layout,35
+142,142,13.036580030281689,77.574799378169,4.0,Monday,0.048333021324392864,Low,"Dr Rajgopal Road, Infantry Towers, Naidu Layout, Sanjay Nagar, Bengaluru, Karnataka. Pin-560094 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+143,415,12.840461776149738,77.67688201187552,4.0,Friday,0.14125495668748617,High,"Hosur Road, Salarpuria Sattva Alexandria Tech Park, Veerasandra Industrial Area, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+144,60,12.901579936666668,77.59388411833334,22.0,Tuesday,0.020422403376504025,Low,"Rose Garden Road, Kalyani Vista Phase 2, JP Nagar Phase 5, Bengaluru, Karnataka. Pin-560078 (India)",No Junction,J.P. Nagar,88
+145,28,12.935499453571428,77.51241256785714,5.0,Wednesday,0.009530454909035212,Low,"Mysore Road, Navami Landmark, Bangalore University, Jnana Bharathi, Bengaluru, Karnataka. Pin-560056 (India)",No Junction,Jnanabharathi,85
+146,125,12.96804840926621,77.74962152773368,2.0,Wednesday,0.04254667370105005,Low,"Whitefield Main Road, HBK Layout, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+147,37,12.95579434983393,77.69273915245786,5.0,Monday,0.012593815415510816,Low,"HAL Airport Road, Doddanekundi Circle, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,HAL Old Airport,13
+148,106,12.938268876415094,77.59262558584906,3.0,Wednesday,0.03607957929849044,Low,"8th Main Road, NIMHANS, Bengaluru, Karnataka. Pin-560029 (India)",No Junction,Wilson Garden,32
+149,48,12.960447314583334,77.74734211458333,23.0,Saturday,0.016337922701203222,Low,"Whitefield Main Road, Carmel Heights, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+150,28,12.987733525,77.58250393571429,5.0,Wednesday,0.009530454909035212,Low,"Crescent Road, Sri Katan Layout, Seshadripuram, Bengaluru, Karnataka. Pin-560001 (India)",BTP054 - Shivananda Circle,High ground,11
+151,21,13.008323309523808,77.48431117142857,6.0,Tuesday,0.007147841181776409,Low,"Andrahalli Main Road, Andhrahalli, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+152,73,13.055021709589042,77.53483411369864,5.0,Sunday,0.024847257441413233,Low,"Abbigere Main Road, Patel Shamanna Layout, Kammagondanahalli, Bengaluru, Karnataka. Pin-560015 (India)",No Junction,Jalahalli,43
+153,142,12.962884598806205,77.73293970875498,5.0,Sunday,0.048333021324392864,Low,"Nallurahalli Road, SV Mayfair, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+154,88,13.020854890399692,77.6566916870206,21.0,Friday,0.02995285828553924,Low,"Horamavu Main Road, Sycon Cressida, Ashirwad Colony, Horamavu, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,Hennuru,81
+155,58,12.903501152163498,77.64207605693441,5.0,Saturday,0.019741656597287223,Low,"27th Cross Road, Ramachandra Reddy Layout, Mangammanapalya, Bommanahalli, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,HSR Layout,45
+156,112,12.993114863192158,77.71669894757066,22.0,Friday,0.03812181963614085,Low,"Hoodi Main Road, Thigalarapalya, Hoodi, Bengaluru, Karnataka. Pin-560048 (India)",No Junction,Mahadevapura,84
+157,83,13.068745854216868,77.5301333,7.0,Wednesday,0.028250991337497235,Low,"Forest Region Road, Vymac Circle, Kammagondanahalli, Bengaluru, Karnataka. Pin-560015 (India)",No Junction,Jalahalli,43
+158,131,12.981131652671756,77.75170033664122,2.0,Friday,0.04458891403870045,Low,"Whitefield Main Road, HM Tech Park, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+159,38,12.897378002761842,77.57128288582834,21.0,Tuesday,0.012934188805119215,Low,"Konanakunte Main Road, Narasamma Layout, Konanakunte, Bengaluru, Karnataka. Pin-560062 (India)",No Junction,K.S. Layout,35
+160,74,12.894378589795517,77.65722500390483,5.0,Monday,0.025187630831021632,Low,"Haralur Road, Birla Circle, Haralur, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,HSR Layout,45
+161,160,12.96832921554153,77.70121574681863,3.0,Tuesday,0.05445974233734407,Low,"Outer Ring Road, Karthik Nagar, Marathahalli, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,HAL Old Airport,13
+162,74,13.003469733783783,77.66272391486487,22.0,Saturday,0.025187630831021632,Low,"2nd Main Road, Kasturi Nagar, Banaswadi, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,Banaswadi,34
+163,159,12.90326848490566,77.58579007861634,6.0,Thursday,0.05411936894773566,Low,"24th Main Road, Sri SN Venkatesh Reddy Circle, JP Nagar Phase 6, Bengaluru, Karnataka. Pin-560078 (India)","BTP221 - 15th Cross, 24th Main, JP Nagar",J.P. Nagar,88
+164,52,12.883556637275948,77.75235374470373,22.0,Sunday,0.01769941625963682,Low,"Varthur Main Road, Dommansandra Circle, Dommasandra Anekal Taluka, Bengaluru, Karnataka. Pin-562125 (India)",No Junction,No Police Station,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+165,64,12.901499509375,77.6604547515625,6.0,Monday,0.021783896934937628,Low,"Haralur Road, Madduramma Junction, Ambalipura, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,Bellandur,82
+166,20,12.91698876,77.62911956,23.0,Saturday,0.0068074677921680085,Low,"Outer Ring Road, Ozone Chamber, HSR Layout, Bengaluru, Karnataka. Pin-560034 (India)",No Junction,Madiwala,9
+167,86,13.24478781395349,77.71324983837209,4.0,Friday,0.02927211150632244,Low,"Sulibele Road, Giriyamma Circle, Devanahalli, Karnataka. Pin-562110 (India)",No Junction,Devanahalli Airport,41
+168,82,13.013022274390243,77.6264171012195,22.0,Friday,0.027910617947888836,Low,"Sri Vinayaka Temple Main Road, Sait Palya, Lingarajapuram, Bengaluru, Karnataka. Pin-560084 (India)",No Junction,Banaswadi,34
+169,133,12.923330173466175,77.65111189900502,5.0,Sunday,0.04526966081791725,Low,"27th Main Road, HSR Layout 27th Main Junction, HSR Layout, Bengaluru, Karnataka. Pin-560102 (India)",No Junction,HSR Layout,45
+170,47,12.96167819574468,77.61525553829787,21.0,Monday,0.01599754931159482,Low,"ORC Road, Karnataka Police Quarters, Victoria Layout, Bengaluru, Karnataka. Pin-560047 (India)",BTP142 - Lower Agram Road Junction,Ashok Nagar,8
+171,271,13.121362182287823,77.61531493210333,22.0,Saturday,0.09224118858387652,Low,"Bagaluru Main Road, KVSR Layout, Kattigenahalli, Bengaluru, Karnataka. Pin-560063 (India)",No Junction,Yelahanka,36
+172,49,13.116474926530612,77.5781159755102,21.0,Thursday,0.01667829609081162,Low,"Doddaballapur Main Road, Nagarjuna Meadows, Anantapura, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+173,53,13.199859533962263,77.67925798113208,5.0,Wednesday,0.01803978964924522,Low,"Kempegowda International Airport Road, Yerthiganahalli, Bengaluru, Karnataka. Pin-562157 (India)",No Junction,Devanahalli Airport,41
+174,30,13.02787531,77.51874462333333,5.0,Monday,0.010211201688252012,Low,"TVS Cross Road, TVS Cross, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Peenya,20
+175,72,13.002125655984795,77.63302435143993,5.0,Monday,0.02450688405180483,Low,"Banaswadi Main Road, Maruthi Sevanagar, Bengaluru, Karnataka. Pin-560033 (India)",No Junction,Banaswadi,34
+176,57,13.050225659649122,77.50774890350877,7.0,Sunday,0.019401283207678824,Low,"Hesaraghatta Main Road, Havanoor Extension, Bagalagunte, Bengaluru, Karnataka. Pin-560073 (India)",No Junction,Chikkabanavara,86
+177,61,12.92421288798585,77.57513848639132,5.0,Monday,0.020762776766112424,Low,"10th Cross Road, Jagathguru Shri Sivaratripura Circle, Jayanagar, Bengaluru, Karnataka. Pin-560070 (India)","BTP114 - KR Road Junction, Near JSS",Banashankari,23
+178,53,13.081696405819756,77.54826110635493,2.0,Thursday,0.01803978964924522,Low,"Hesarghatta Road, Mohammad Sab Palya Circle, Vidyaranyapura, Bengaluru, Karnataka. Pin-560097 (India)",No Junction,Yelahanka,36
+179,44,13.041945052272728,77.61349398409091,6.0,Thursday,0.01497642914276962,Low,"MBT Road, Govind Pura, Nagavara, Bengaluru, Karnataka. Pin-560045 (India)",No Junction,K.G. Halli,46
+180,38,12.998129413157894,77.60562266052631,23.0,Wednesday,0.012934188805119215,Low,"Harris Road, Byadarahalli, Benson Town, Bengaluru, Karnataka. Pin-560046 (India)",No Junction,R.T. Nagar,21
+181,32,12.95262324375,77.619650046875,0.0,Friday,0.010891948467468814,Low,"Neelasandra Road, Samastha Nagar, Koramangala, Bengaluru, Karnataka. Pin-560047 (India)",No Junction,Ashok Nagar,8
+182,69,12.938124410144928,77.53320338115942,21.0,Tuesday,0.02348576388297963,Low,"60 Feet Road, Veerabhadra Nagara Circle, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",No Junction,Banashankari,23
+183,52,12.835656334615383,77.67918780576923,21.0,Friday,0.01769941625963682,Low,"Hosur Road, Columbia Aaltius, Electronic City, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+184,26,12.986702138461538,77.6901161576923,19.0,Wednesday,0.00884970812981841,Low,"MN Krishnarao Road, Shivaganga Layout Phase 1, Mahadevapura, Bengaluru, Karnataka. Pin-560048 (India)",No Junction,Mahadevapura,84
+185,67,12.955041,77.7447579880597,2.0,Saturday,0.02280501710376283,Low,"Varthur Main Road, Prestige Raintree Park, Sorahunise, Bengaluru, Karnataka. Pin-560087 (India)",No Junction,Whitefield,39
+186,106,12.985459871698112,77.74565409339623,5.0,Wednesday,0.03607957929849044,Low,"Mims Gulmohar Road, Gulmohar, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+187,30,13.080002553333333,77.55920097666667,21.0,Friday,0.010211201688252012,Low,"Vidyaranyapura Main Road, Block 4, HMT Layout, Vidyaranyapura, Bengaluru, Karnataka. Pin-560097 (India)",No Junction,Yelahanka,36
+188,139,13.143383110647482,77.61783318251798,19.0,Tuesday,0.04731190115556766,Low,"Hosahalli Main Road, Hunasamaranahalli, Bengaluru, Karnataka. Pin-562157 (India)",No Junction,Chikkajala,40
+189,99,12.95636025077436,77.73165598644366,3.0,Friday,0.03369696557123164,Low,"HAL Airport Road, Miraya Rose, Siddapura, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Whitefield,39
+190,324,12.958680916975307,77.66807512901235,21.0,Sunday,0.11028097823312173,Low,"Dr BR Ambedkar Road, HAL Circle, Airport Area, Bengaluru, Karnataka. Pin-560017 (India)",No Junction,HAL Old Airport,13
+191,70,13.060387791428573,77.65207824000001,5.0,Sunday,0.02382613727258803,Low,"Doddagubbi Road, Chikka Aneppa Layout, Narayanpura, Kothnur Narayanapura, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+192,22,13.248408386363637,77.71558661363636,23.0,Sunday,0.00748821457138481,Low,"Bangalore Bellary Road, Puttappana Gudi Bidi, Devanahalli, Karnataka. Pin-562110 (India)",No Junction,Devanahalli Airport,41
+193,39,13.197011235897435,77.70558586923077,5.0,Tuesday,0.013274562194727616,Low,"Airport City Avenue, Arisinakunte, Bengaluru, Karnataka. Pin-560300 (India)",No Junction,Devanahalli Airport,41
+194,26,13.023841367951995,77.6433734127995,4.0,Wednesday,0.00884970812981841,Low,"5th A Cross Road, HRBR Layout Extension, Kalyan Nagar, Bengaluru, Karnataka. Pin-560043 (India)",No Junction,Banaswadi,34
+195,21,12.926638838095238,77.66985353333332,5.0,Tuesday,0.007147841181776409,Low,"2nd Main Road, Sobha Mayflower Apartment, Bellandur, Bengaluru, Karnataka. Pin-560103 (India)",No Junction,Bellandur,82
+196,187,12.949983819786095,77.52241564973262,2.0,Monday,0.06364982385677087,Low,"Dr Rajkumar Puniya Bhoomi Road, BDA Layout, Block 3, Chandra Layout Stage 1, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Byatarayanapura,26
+197,22,12.995307536363638,77.60242233181818,22.0,Saturday,0.00748821457138481,Low,"Millers Road, Aalco Layout, Benson Town, Bengaluru, Karnataka. Pin-560046 (India)",No Junction,R.T. Nagar,21
+198,34,13.097950347058823,77.56742052058823,23.0,Friday,0.011572695246685614,Low,"Yelahanka Road, Sai Ram Layout, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+199,61,12.927338608196722,77.59710771639344,22.0,Friday,0.020762776766112424,Low,"East End A Main Road, SRK Garden, Jayanagar, Bengaluru, Karnataka. Pin-560011 (India)","BTP127 - Sagar Hospital, Jayanagar",Jayanagara,25
+200,26,13.011106299999998,77.59504112307692,5.0,Wednesday,0.00884970812981841,Low,"JC Nagar Main Road, Hankappa Block, JC Nagar, Bengaluru, Karnataka. Pin-560006 (India)",No Junction,R.T. Nagar,21
+201,24,12.827370608333332,77.68220315416666,21.0,Wednesday,0.008168961350601611,Low,"Hosur Road, Hebbagodi, Bengaluru, Karnataka. Pin-560099 (India)",No Junction,Electronic City,38
+202,21,13.017360095238095,77.70461603809524,21.0,Wednesday,0.007147841181776409,Low,"MBT Road, Vinayaka Layout, Battarahalli, KR Puram, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+203,24,13.004525133333333,77.61592355416667,5.0,Saturday,0.008168961350601611,Low,"Hall Road, SBI Senior Officers Flats, Richards Town, Bengaluru, Karnataka. Pin-560005 (India)",No Junction,Pulikeshinagar(F.Town),14
+204,66,12.985661193939395,77.5679895530303,5.0,Sunday,0.022464643714154426,Low,"5th Main Road, Sunrise Circle, Srirampuram, Bengaluru, Karnataka. Pin-560021 (India)",No Junction,Sheshadripuram,87
+205,22,13.059925617723524,77.50669386994943,5.0,Monday,0.00748821457138481,Low,"Hesaraghatta Main Road, Janapriya Heights Apartment, Mallasandra, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",No Junction,Chikkabanavara,86
+206,48,12.973514227083333,77.51259797083334,22.0,Saturday,0.016337922701203222,Low,"6th Main Road, Nagarbhavi Stage 2, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Jnanabharathi,85
+207,22,12.921444718181817,77.63849843181818,2.0,Sunday,0.00748821457138481,Low,"7th Cross Road, Bildens Swarganga, Jakkasandra, Koramangala, Bengaluru, Karnataka. Pin-560034 (India)",No Junction,Madiwala,9
+208,29,12.915535541379311,77.69870208965516,21.0,Saturday,0.009870828298643611,Low,"Gear School Road, AET Junction, Doddakannelli, Bengaluru, Karnataka. Pin-560035 (India)",No Junction,Bellandur,82
+209,69,13.052508618328591,77.48689608861314,6.0,Wednesday,0.02348576388297963,Low,"Mumbai Bengaluru Highway, Chikkabidarakallu, Bengaluru, Karnataka. Pin-560073 (India)",No Junction,No Police Station,86
+210,64,13.049927409375,77.630143803125,10.0,Tuesday,0.021783896934937628,Low,"Thanisandra Main Road, Aswath Nagar Circle, Thanisandra, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+211,26,12.8919736,77.63202441153847,6.0,Saturday,0.00884970812981841,Low,"13th Main Road, Nandishwara Layout, Garvebhavi Palya, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,Hulimavu,44
+212,105,13.054274614285713,77.7629146247619,5.0,Monday,0.03573920590888204,Low,"MBT Road, Brigade Golden Triangle, Sannatammanahalli, Bengaluru, Karnataka. Pin-560049 (India)",No Junction,K.R. Pura,15
+213,31,12.95010815483871,77.68973369677418,0.0,Wednesday,0.010551575077860413,Low,"Yemalur Road, Divyasree Technopolis, 77 Town Centre, Yemlur, Bengaluru, Karnataka. Pin-560037 (India)",No Junction,HAL Old Airport,13
+214,41,13.067793034146343,77.58038240243903,6.0,Friday,0.013955308973944418,Low,"4th Main Road, Sri Ammembal Subbarao Pai Nagara, Sahakara Nagar, Bengaluru, Karnataka. Pin-560097 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+215,23,12.988636239130434,77.72907489565218,5.0,Monday,0.00782858796099321,Low,"Whitefield Road, Embassy East Avenue, EPIP Zone Phase 1, Whitefield, Bengaluru, Karnataka. Pin-560066 (India)",No Junction,Mahadevapura,84
+216,33,13.021072248484849,77.5284849030303,0.0,Monday,0.011232321857077213,Low,"100 Feet Road, Kanteerava Studio Circle, Bengaluru, Karnataka. Pin-560096 (India)",No Junction,Yeshwanthpura,22
+217,52,13.045724384615385,77.54870696346154,5.0,Monday,0.01769941625963682,Low,"Jalahalli Main Road, Sri Veera Madakari Nayaka Circle, Jalahalli, Bengaluru, Karnataka. Pin-560013 (India)",No Junction,Jalahalli,43
+218,74,12.861937021621621,77.52999799594595,6.0,Tuesday,0.025187630831021632,Low,"Konanakunte Main Road, SS Vrudhi, VISL Layout, Thalaghattapura, Bengaluru, Karnataka. Pin-560109 (India)",No Junction,Thalagattapura,83
+219,32,12.892228190625,77.57208905,7.0,Thursday,0.010891948467468814,Low,"Chunchaghatta Main Road, Kuvempu Circle, Konanakunte, Bengaluru, Karnataka. Pin-560062 (India)",No Junction,Thalagattapura,83
+220,27,13.025385439506172,77.52031411604939,20.0,Friday,0.009190081519426812,Low,"Rajgopal Nagar Main Road, SBM Circle, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Peenya,20
+221,43,13.057356725581394,77.47249849302325,23.0,Saturday,0.01463605575316122,Low,"Mumbai Bengaluru Highway, Madavara, Bengaluru, Karnataka. Pin-560073 (India)",No Junction,No Police Station,86
+222,57,12.876032043859649,77.61658741929826,6.0,Sunday,0.019401283207678824,Low,"Westend Avenue, Akshaya Nagar, Nyanappanahalli, Devarachikannahalli, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,Hulimavu,44
+223,35,13.199321631428571,77.70222906857143,3.0,Tuesday,0.011913068636294015,Low,"Cargo Road, Arisinakunte, Bengaluru, Karnataka. Pin-560300 (India)",No Junction,Devanahalli Airport,41
+224,33,12.9835753,77.67983541515152,22.0,Thursday,0.011232321857077213,Low,"Kaggadaspura Main Road, Jagadaapura, Kaggadasapura, Bengaluru, Karnataka. Pin-560093 (India)",No Junction,Banaswadi,34
+225,26,12.928501834615385,77.59163505000001,6.0,Monday,0.00884970812981841,Low,"Tilak Nagar Main Road, Corporation Layout, Tilak Nagar, Jayanagar, Bengaluru, Karnataka. Pin-560011 (India)",No Junction,Jayanagara,25
+226,90,12.855401208402709,77.66453002912671,20.0,Tuesday,0.030633605064756035,Low,"Hosur Road, Nanjuda Reddy Layout, Phase 1, Electronic City, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+227,22,12.938943654545454,77.63236656363637,21.0,Friday,0.00748821457138481,Low,"Ejipura Main Road, VGS Layout, Ejipura, Bengaluru, Karnataka. Pin-560047 (India)",No Junction,Ashok Nagar,8
+228,40,12.88343708135979,77.5492548190156,4.0,Sunday,0.013614935584336017,Low,"Anjanapura Main Road, Nadaprabhu Kempegowda Circle, Raghuvanahalli, Bengaluru, Karnataka. Pin-560062 (India)",No Junction,Thalagattapura,83
+229,34,12.942307411764705,77.54839280588236,7.0,Monday,0.011572695246685614,Low,"Sri Kumaraswamy Temple Road, Muneshwara Block, Banashankari Stage 1, Bengaluru, Karnataka. Pin-560026 (India)",No Junction,Banashankari,23
+230,39,13.060786964102563,77.46124334102565,21.0,Saturday,0.013274562194727616,Low,"Mumbai Bengaluru Highway, Nadaprabhu Kempegowda Circle, Madanaiyakanahalli, Bengaluru, Karnataka. Pin-562162 (India)",No Junction,No Police Station,86
+231,22,13.05666899090909,77.65158540454546,21.0,Wednesday,0.00748821457138481,Low,"Byrathi Main Road, Hoodi, Kothnur Narayanapura, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+232,28,12.985986092857143,77.48764547857142,7.0,Tuesday,0.009530454909035212,Low,"Magadi Main Road, Gaddekhani, Anjana Nagar, Herohalli, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+233,80,13.068504235,77.627500835,8.0,Thursday,0.027229871168672034,Low,"80 Feet Road, Shirdi Sai Rathan Layout, Hegde Nagar, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+234,50,13.029171684,77.58095856599999,5.0,Saturday,0.017018669480420023,Low,"60 Feet Road, KEB Layout, Sanjay Nagar, Bengaluru, Karnataka. Pin-560094 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+235,20,12.960441764999999,77.50512088,23.0,Saturday,0.0068074677921680085,Low,"Mallathahalli Road, Kengunte Circle, Bengaluru, Karnataka. Pin-560056 (India)",No Junction,Jnanabharathi,85
+236,19,12.910487189473685,77.61003476842106,22.0,Friday,0.006467094402559608,Low,"16th Main Road, Sunshine Colony, BTM Layout Stage 2, Bengaluru, Karnataka. Pin-560076 (India)",No Junction,Mico Layout,31
+237,28,12.988331825,77.47334442142858,23.0,Saturday,0.009530454909035212,Low,"Magadi Main Road, Dodda Gollarahatti, Bengaluru, Karnataka. Pin-560091 (India)",No Junction,Kamakshipalya,33
+238,109,13.006701333944955,77.62124192568808,23.0,Thursday,0.037100699467315645,Low,"Lingarajapuram Flyover, Old Bagalur Layout, Lingarajapuram, Bengaluru, Karnataka. Pin-560084 (India)",No Junction,Pulikeshinagar(F.Town),14
+239,29,13.161279831034483,77.62652933448275,20.0,Tuesday,0.009870828298643611,Low,"Bengaluru Bellary Road, Vidyanagar Junction, Chikkajala, Bengaluru, Karnataka. Pin-562157 (India)",No Junction,Chikkajala,40
+240,34,12.979652305882352,77.51083590882352,5.0,Saturday,0.011572695246685614,Low,"Sri Annapoorneshwari Temple Road, Nagarbhavi BDA Shopping Complex, Block 3, Nagarbhavi Stage 2, Bengaluru, Karnataka. Pin-560072 (India)",No Junction,Jnanabharathi,85
+241,30,12.960996643333335,77.55096740333333,22.0,Thursday,0.010211201688252012,Low,"Shantaveri Gopalagowda Road, Old Guddadahalli, Bengaluru, Karnataka. Pin-560026 (India)","BTP093 - Toll Gate, Mysore Road",Magadi Road,29
+242,42,12.806362238095238,77.69840978095237,23.0,Saturday,0.014295682363552819,Low,"Hosur Road, Bangaranna Khanavali, Bommasandra, Bengaluru, Karnataka. Pin-560099 (India)",No Junction,Electronic City,38
+243,47,13.063791474468085,77.65064846808511,6.0,Friday,0.01599754931159482,Low,"Hennur Main Road, Arge Helios, Sangam Enclave, Kothnur Narayanapura, Bengaluru, Karnataka. Pin-560077 (India)",No Junction,Hennuru,81
+244,27,12.919249851931097,77.54212892901704,7.0,Friday,0.009190081519426812,Low,"Ittamadu Road, Thimmaraya Gowda Layout, Ittamadu, Banashankari Stage 3, Bengaluru, Karnataka. Pin-560085 (India)",No Junction,Banashankari,23
+245,50,12.920696404000001,77.60048207599999,6.0,Sunday,0.017018669480420023,Low,"Guruppan Palya Main Road, Gurappanapalya Junction, BTM Layout Stage 1, Bengaluru, Karnataka. Pin-560029 (India)",BTP128 - Gorappanapalya Junction,Mico Layout,31
+246,19,12.991653968421053,77.72049187368421,6.0,Saturday,0.006467094402559608,Low,"Whitefield Road, MD Pura, Bengaluru, Karnataka. Pin-560048 (India)",No Junction,Mahadevapura,84
+247,26,13.086137807692307,77.63503402692308,22.0,Tuesday,0.00884970812981841,Low,"Thanisandra Main Road, Orchid Piccadilly, Chokkanahalli, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Hennuru,81
+248,28,12.9063283,77.58138778214285,2.0,Sunday,0.009530454909035212,Low,"Dr Rajkumar Puniya Bhoomi Road, Learning to Fly, JP Nagar Phase 6, Bengaluru, Karnataka. Pin-560078 (India)","BTP200 - 15th Cross, 33rd Main, JP Nagar",J.P. Nagar,88
+249,20,12.967554375,77.636719385,7.0,Wednesday,0.0068074677921680085,Low,"Indiranagar Double Road, Sri Paramahamsa Yogananda Circle, Indiranagar, Bengaluru, Karnataka. Pin-560008 (India)",No Junction,Jeevanbheemanagar,4
+250,43,13.014900930232558,77.76142034186046,22.0,Monday,0.01463605575316122,Low,"Chikka Banahalli Road, Alpine Viva, Belathur, Bengaluru, Karnataka. Pin-560067 (India)",No Junction,Mahadevapura,84
+251,31,13.020695370967742,77.61357114193548,1.0,Thursday,0.010551575077860413,Low,"Dr Ambedkar Medical College Road, Sowkar Nagar, Kadugondanahalli, Bengaluru, Karnataka. Pin-560045 (India)",No Junction,K.G. Halli,46
+252,16,12.99383611875,77.57733779375,22.0,Monday,0.005445974233734407,Low,"J Lingaiah Road, Renaissance Crags, Chakrawarti Iyengar Layout, Seshadripuram, Bengaluru, Karnataka. Pin-560020 (India)",No Junction,Sheshadripuram,87
+253,21,12.994269133333333,77.75757687142857,21.0,Tuesday,0.007147841181776409,Low,"Whitefield Main Road, Gopal Krishna Nagar, Kadugodi Plantation, Bengaluru, Karnataka. Pin-560067 (India)",No Junction,Mahadevapura,84
+254,166,12.991869759036145,77.65226675903615,1.0,Thursday,0.05650198267499447,Low,"Railway Line Road, NGEF Layout, Benaiganahalli, Bengaluru, Karnataka. Pin-560038 (India)",No Junction,Banaswadi,34
+255,21,13.028918452380951,77.66400555714286,5.0,Saturday,0.007147841181776409,Low,"Horamavu Main Road, Jayanthi Nagar Circle, Horamavu, Bengaluru, Karnataka. Pin-560113 (India)",No Junction,Hennuru,81
+256,31,12.887182636187772,77.64971600766752,6.0,Sunday,0.010551575077860413,Low,"2nd Main Road, Old Prabhu Layout, Kudlu, Bengaluru, Karnataka. Pin-560068 (India)",No Junction,Electronic City,38
+257,23,12.981942239130435,77.62411184782609,6.0,Saturday,0.00782858796099321,Low,"Old Madras Road, RMZ Millenia, Halasuru, Bengaluru, Karnataka. Pin-560008 (India)",No Junction,Halasur,17
+258,31,12.909757741935485,77.51337037741936,5.0,Sunday,0.010551575077860413,Low,"Sri Sri Sri Tiruchi Mahaswamiji Road, Subhash Chandrabose Nagar, BEML Layout Stage 5, Rajarajeshwari Nagar, Bengaluru, Karnataka. Pin-560098 (India)",No Junction,Kengeri,42
+259,61,13.01413771147541,77.4921550590164,7.0,Thursday,0.020762776766112424,Low,"Thigalarapalya Main Road, Stage 2, Peenya, Bengaluru, Karnataka. Pin-560058 (India)",No Junction,Kamakshipalya,33
+260,20,12.887384870235461,77.7384770025872,23.0,Thursday,0.0068074677921680085,Low,"Sarjapura Main Road, Muthanallur Cross, Dommasandra Anekal Taluka, Bengaluru, Karnataka. Pin-562125 (India)",No Junction,No Police Station,39
+261,34,12.990824968296607,77.68775031272322,0.0,Sunday,0.011572695246685614,Low,"Mahadevapura Flyover, Mahadevapura, Bengaluru, Karnataka. Pin-560048 (India)",No Junction,Mahadevapura,84
+262,45,13.035724332592592,77.51417264962963,0.0,Sunday,0.015316802532378018,Low,"1st Main Road, Dynamtic Circle, T Dasarahalli, Bengaluru, Karnataka. Pin-560057 (India)",No Junction,Peenya,20
+263,22,12.913729566796093,77.48637932642025,5.0,Monday,0.00748821457138481,Low,"Mysore Road, Nathamkaiamcheri, Kengeri, Bengaluru, Karnataka. Pin-560059 (India)",No Junction,Kengeri,42
+264,35,12.994979545714285,77.65396894857143,0.0,Thursday,0.011913068636294015,Low,"4th Main Road, High Court Staff Quarters Complex, Benaiganahalli, Bengaluru, Karnataka. Pin-560038 (India)",No Junction,Banaswadi,34
+265,32,13.110224965625,77.60424168125,22.0,Wednesday,0.010891948467468814,Low,"Bellary Road, Embassy Business Hub, Yelahanka, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
+266,22,12.944951445454546,77.49529675,23.0,Wednesday,0.00748821457138481,Low,"Kengeri Main Road, Jnana Bharathi, Bengaluru, Karnataka. Pin-560056 (India)",No Junction,Jnanabharathi,85
+267,24,13.022622391666667,77.601330075,0.0,Thursday,0.008168961350601611,Low,"Adi Kabir Ashram Main Road, Mariappa Garden, RT Nagar, Bengaluru, Karnataka. Pin-560032 (India)",No Junction,R.T. Nagar,21
+268,35,12.948439345714286,77.62764461428571,22.0,Sunday,0.011913068636294015,Low,"Ejipura Main Road, Gowda Muniswamy Garden, Ejipura, Bengaluru, Karnataka. Pin-560047 (India)",No Junction,Ashok Nagar,8
+269,30,12.85432268,77.66211305,4.0,Saturday,0.010211201688252012,Low,"Hewlett Packard Avenue, Nanjuda Reddy Layout, Phase 1, Electronic City, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+270,116,12.85093054137931,77.65745046896551,6.0,Wednesday,0.039483313194574446,Low,"Road Number 1, Salarpuria Infozone, Phase 1, Electronic City, Bengaluru, Karnataka. Pin-560100 (India)",No Junction,Electronic City,38
+271,22,13.019063354545455,77.61872226363636,23.0,Wednesday,0.00748821457138481,Low,"Vinoba Nagar Main Road, Mysore Income Tax Layout, Kadugondanahalli, Bengaluru, Karnataka. Pin-560045 (India)",No Junction,K.G. Halli,46
+272,20,13.064377389999999,77.571527255,4.0,Sunday,0.0068074677921680085,Low,"Kodigehalli Road, AVR Layout, Virupakshapura, Bengaluru, Karnataka. Pin-560097 (India)",No Junction,Kodigehalli,"<IntegerArray>
+[]
+Length: 0, dtype: Int64"
+273,20,13.105709049999998,77.600782545,22.0,Sunday,0.0068074677921680085,Low,"Bellary Road, Krishnaja Avenue, Maruthi Nagar, Palanahalli, Bengaluru, Karnataka. Pin-560064 (India)",No Junction,Yelahanka,36
